@@ -5,7 +5,7 @@ const site = {
   title: 'Curtis Warcup — Full-stack developer building with Claude Code',
   tagline:
     'Full-stack developer in Vancouver, building real tools with Claude Code. Before that: seven years at Apple, the last few leading a team of 100+.',
-  email: 'curtis.gwarcup@gmail.com',
+  email: 'curtiswarcup@pm.me',
   links: {
     github: 'https://github.com/Cwarcup',
     linkedin: 'https://www.linkedin.com/in/curtiswarcup/',

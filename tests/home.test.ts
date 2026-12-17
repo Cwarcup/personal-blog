@@ -23,7 +23,7 @@ describe('home page', () => {
 
   it('contact has email, GitHub and LinkedIn', () => {
     const hrefs = home().querySelectorAll('#contact a').map((a) => a.getAttribute('href'))
-    expect(hrefs).toContain('mailto:curtis.gwarcup@gmail.com')
+    expect(hrefs).toContain('mailto:curtiswarcup@pm.me')
     expect(hrefs).toContain('https://github.com/Cwarcup')
     expect(hrefs).toContain('https://www.linkedin.com/in/curtiswarcup/')
   })
