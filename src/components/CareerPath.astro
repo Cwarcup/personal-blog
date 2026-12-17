@@ -1,0 +1,30 @@
+---
+const steps = [
+  { when: '2016–2023', what: 'Apple', detail: 'Seven years in retail, ending as a Lead (Associate Manager) running a team of 100+, training and onboarding included.' },
+  { when: '2022', what: 'Lighthouse Labs', detail: 'Full-stack web development diploma, taken while still at Apple.' },
+  { when: '2023–now', what: '14 Oranges', detail: 'Full-stack developer, remote: PHP and WordPress builds, Ubuntu and Nginx servers, working directly with clients.' },
+  { when: 'Now', what: 'Building with Claude Code', detail: 'The projects above. Looking for a team that wants someone who can ship and lead.' },
+]
+---
+<section aria-labelledby="path-h">
+  <h2 id="path-h">How I got here</h2>
+  <ol class="path">
+    {steps.map((s) => (
+      <li>
+        <span class="when muted">{s.when}</span>
+        <span><strong>{s.what}.</strong> {s.detail}</span>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .path { list-style: none; margin: 0; padding: 0 0 0 1.1rem; border-left: 3px solid var(--rule); }
+  .path li { display: grid; gap: 0.15rem; padding: 0 0 1.2rem; position: relative; max-width: var(--measure); }
+  .path li::before {
+    content: ''; position: absolute; left: calc(-1.1rem - 8px); top: 0.45rem;
+    width: 13px; height: 13px; border-radius: 3px; background: var(--alpha); box-shadow: 0 2px 0 var(--alpha-side);
+  }
+  .path li:last-child::before { background: var(--escape); box-shadow: 0 2px 0 var(--escape-side); }
+  .when { font-size: var(--step--1); }
+</style>

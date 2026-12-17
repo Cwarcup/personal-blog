@@ -1,0 +1,18 @@
+---
+import site from '../data/site'
+---
+<section id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h">Get in touch</h2>
+  <p>The fastest way to reach me is email. I reply within a day.</p>
+  <ul class="contact">
+    <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+    <li><a href={site.links.linkedin}>LinkedIn</a></li>
+    <li><a href={site.links.github}>GitHub</a></li>
+  </ul>
+  <p class="muted archive">Older bootcamp-era projects are still on <a href={site.links.github}>GitHub</a>.</p>
+</section>
+
+<style>
+  .contact { list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0.6rem 1.8rem; font-weight: 600; font-size: var(--step-1); }
+  .archive { font-size: var(--step--1); }
+</style>

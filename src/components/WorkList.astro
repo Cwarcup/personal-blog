@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content'
+const work = (await getCollection('work')).sort((a, b) => a.data.order - b.data.order)
+---
+<section id="work" aria-labelledby="work-h">
+  <h2 id="work-h">Selected work</h2>
+  <ol class="work">
+    {work.map((w) => (
+      <li>
+        <a href={`/work/${w.id}`}>
+          <h3>{w.data.title}</h3>
+          <p class="muted">{w.data.summary}</p>
+          <p class="stack">{w.data.stack.slice(0, 4).join(', ')}</p>
+        </a>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<style>
+  .work { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+  .work li { border-bottom: 1px solid var(--rule); }
+  .work a { display: block; padding: 1.4rem 0; text-decoration: none; }
+  .work a:hover h3 { text-decoration: underline; text-decoration-color: var(--escape); text-decoration-thickness: 0.1em; text-underline-offset: 0.2em; }
+  .work p { margin: 0.4rem 0 0; }
+  .stack { font-size: var(--step--1); color: var(--ink-soft); }
+</style>

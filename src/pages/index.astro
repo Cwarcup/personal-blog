@@ -1,7 +1,27 @@
 ---
 import Base from '../layouts/Base.astro'
+import Status from '../components/Status.astro'
+import WorkList from '../components/WorkList.astro'
+import HowIWork from '../components/HowIWork.astro'
+import ClientWork from '../components/ClientWork.astro'
+import CareerPath from '../components/CareerPath.astro'
+import Contact from '../components/Contact.astro'
 import site from '../data/site'
 ---
 <Base title={site.title} description={site.tagline} path="/">
-  <h1>Curtis Warcup</h1>
+  <header class="hero">
+    <h1>Curtis Warcup</h1>
+    <p class="lede">{site.tagline}</p>
+    <Status />
+  </header>
+  <WorkList />
+  <HowIWork />
+  <ClientWork />
+  <CareerPath />
+  <Contact />
 </Base>
+
+<style>
+  .hero { padding: 4.5rem 0 1rem; }
+  .lede { font-size: var(--step-1); line-height: 1.45; margin-top: 1.25rem; max-width: 34ch; }
+</style>

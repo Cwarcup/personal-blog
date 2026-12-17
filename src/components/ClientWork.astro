@@ -1,0 +1,23 @@
+---
+const clients = [
+  { name: 'Straight Flush Plumbing', href: 'https://straightflush.ca', note: 'Next.js site for a local plumber: Lighthouse 65 → 98, first-page rankings for 15+ local searches, 4× qualified leads.' },
+  { name: 'Rankin Spence Group', href: 'https://rankinspence.ca', note: 'Website for an accounting and bookkeeping firm with 30+ years in practice.' },
+]
+---
+<section id="clients" aria-labelledby="clients-h">
+  <h2 id="clients-h">Client work</h2>
+  <dl class="clients">
+    {clients.map((c) => (
+      <div>
+        <dt><a href={c.href}>{c.name}</a></dt>
+        <dd class="muted">{c.note}</dd>
+      </div>
+    ))}
+  </dl>
+</section>
+
+<style>
+  .clients { margin: 0; display: grid; gap: 1rem; }
+  dt { font-weight: 650; }
+  dd { margin: 0.2rem 0 0; max-width: var(--measure); }
+</style>

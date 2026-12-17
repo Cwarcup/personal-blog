@@ -1,0 +1,18 @@
+---
+import site from '../data/site'
+---
+{site.status.enabled && (
+  <p class="status">
+    <span class="led" aria-hidden="true"></span>
+    <span data-status>{site.status.text}</span>
+  </p>
+)}
+
+<style>
+  .status { display: inline-flex; align-items: center; gap: 0.6rem; margin: 1.5rem 0 0; font-weight: 550; }
+  .led {
+    width: 0.6rem; height: 0.6rem; border-radius: 50%;
+    background: var(--led);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--led) 22%, transparent), 0 0 10px var(--led);
+  }
+</style>
