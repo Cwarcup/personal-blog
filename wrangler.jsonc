@@ -2,6 +2,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cwarcup",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "cwarcup.com", "custom_domain": true },
+    { "pattern": "www.cwarcup.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
