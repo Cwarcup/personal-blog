@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro'
+import site from '../data/site'
+import '../styles/print.css'
+
+const jobs = [
+  {
+    // CONFIRM: still at 14 Oranges, and the dates.
+    title: 'Full-stack web developer', org: '14 Oranges', where: 'Remote', when: 'Feb 2023 – present',
+    points: [
+      'Build and extend WordPress themes and integrations in PHP, JavaScript and CSS.',
+      'Own server deployments end to end on Ubuntu and Nginx: setup, configuration, upkeep.',
+      'Sole or lead developer on projects that scaled to hundreds of online orders a day.',
+      'Work directly with clients, from chefs to healthcare professionals, alongside design, QA and sales.',
+    ],
+  },
+  {
+    title: 'Lead (Associate Manager)', org: 'Apple', where: 'Richmond, BC', when: 'Oct 2019 – Feb 2023',
+    points: [
+      'Led a team of 100+ across every area of the store.',
+      'Designed and ran storewide meetings, workshops, training and onboarding.',
+      'Go-to person for escalations, balancing business goals against customer outcomes.',
+    ],
+  },
+]
+
+const projects = [
+  { name: 'Home Budget', stack: 'Claude Duet', line: 'Household budget dashboard maintained conversationally through Claude instead of a hand-kept spreadsheet.' },
+  { name: 'Strata council toolkit', stack: 'Claude Code, Python, SQLite FTS, custom skills', line: 'Search, knowledge graph, cited bylaw answers and meeting minutes over years of a volunteer council’s records.' },
+  { name: 'GlassesCMS', stack: 'Next.js 16, PostgreSQL, Prisma', line: 'Replaced a 1996 Access system for an optical store; migrated 630K orders and 127K SKUs.' },
+  { name: 'WhatsApp MCP (fork)', stack: 'Go, Python, MCP', line: 'Hardened an open-source MCP server: prompt-injection guardrails, tool annotations, opt-in webhooks.' },
+  { name: 'Straight Flush Plumbing', stack: 'Next.js, TypeScript', line: 'Client site: Lighthouse 65 → 98, first-page rankings for 15+ local searches, 4× qualified leads.' },
+]
+
+const skills = [
+  ['AI tooling', 'Claude Code, custom skills, MCP servers, scheduled agents, prompt-injection-aware tool design'],
+  ['Languages', 'TypeScript, JavaScript, PHP, Python, SQL, HTML, CSS'],
+  ['Frameworks', 'Next.js, React, Astro, Vue, Node.js, WordPress, Tailwind CSS'],
+  ['Data and infra', 'PostgreSQL, MySQL, SQLite, Prisma, Ubuntu, Nginx, Vercel, Cloudflare, Git'],
+  ['Leadership', 'Team leadership (100+), training and onboarding, client communication'],
+]
+---
+<Base title="Résumé, Curtis Warcup" description="Résumé of Curtis Warcup, full-stack developer building with Claude Code." path="/resume">
+  <div class="resume">
+    <header>
+      <h1>Curtis Warcup</h1>
+      <p class="contact">
+        Full-stack developer, Vancouver, BC. {site.status.enabled && site.status.text}<br />
+        <a href={`mailto:${site.email}`}>{site.email}</a> · <a href="https://cwarcup.com">cwarcup.com</a> · <a href={site.links.github}>github.com/Cwarcup</a> · <a href={site.links.linkedin}>linkedin.com/in/curtiswarcup</a>
+      </p>
+      <button class="print-button" type="button" onclick="window.print()">Save as PDF</button>
+    </header>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      {jobs.map((j) => (
+        <div class="entry">
+          <h3>{j.title}, {j.org}</h3>
+          <p class="when muted">{j.where}, {j.when}</p>
+          <ul>{j.points.map((p) => <li>{p}</li>)}</ul>
+        </div>
+      ))}
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      {projects.map((p) => (
+        <div class="entry">
+          <h3>{p.name} <span class="muted stack">{p.stack}</span></h3>
+          <p>{p.line}</p>
+        </div>
+      ))}
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>{skills.map(([k, v]) => <div class="entry"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry"><h3>Diploma, Full-stack web development, Lighthouse Labs</h3><p class="when muted">2022</p></div>
+      <div class="entry"><h3>BKin, Kinesiology and Exercise Science, University of British Columbia</h3><p class="when muted">2017</p></div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .resume { padding-top: 3rem; }
+  h1 { font-size: var(--step-3); }
+  .contact { margin-top: 0.75rem; font-size: var(--step--1); }
+  h2 { margin-top: 2.25rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule); }
+  h3 { font-size: var(--step-0); font-weight: 650; margin-top: 1rem; }
+  .when, .stack { font-size: var(--step--1); font-weight: 400; margin: 0.1rem 0 0.3rem; }
+  ul { padding-left: 1.2rem; margin: 0.3rem 0 0; }
+  li { margin-bottom: 0.25rem; }
+  dl { margin: 0; }
+  dl .entry { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; margin-top: 0.6rem; }
+  dt { font-weight: 650; }
+  dd { margin: 0; }
+  .print-button {
+    margin-top: 1rem; font: inherit; font-weight: 650; cursor: pointer;
+    background: var(--escape); color: #1b2330; border: 0; border-radius: 8px;
+    padding: 0.55rem 1rem; box-shadow: 0 4px 0 var(--escape-side);
+  }
+  .print-button:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--escape-side); }
+  @media (max-width: 36rem) { dl .entry { grid-template-columns: 1fr; gap: 0.1rem; } }
+</style>

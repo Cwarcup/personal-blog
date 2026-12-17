@@ -1,0 +1,47 @@
+---
+import { getCollection, render } from 'astro:content'
+import Base from '../../layouts/Base.astro'
+
+export async function getStaticPaths() {
+  const work = await getCollection('work')
+  return work.map((entry) => ({ params: { slug: entry.id }, props: { entry } }))
+}
+
+const { entry } = Astro.props
+const { Content } = await render(entry)
+const d = entry.data
+---
+<Base title={`${d.title}, case study by Curtis Warcup`} description={d.summary} path={`/work/${entry.id}`}>
+  <article>
+    <a class="back muted" href="/#work">All work</a>
+    <h1>{d.title}</h1>
+    <p class="lede">{d.summary}</p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>{d.role}</dd></div>
+      <div><dt>Built with</dt><dd>{d.stack.join(', ')}</dd></div>
+      {d.sourceUrl && <div><dt>Source</dt><dd><a href={d.sourceUrl}>View the fork on GitHub</a></dd></div>}
+    </dl>
+    <figure>
+      <img src={d.figure.src} alt={d.figure.alt} width="960" height="540" loading="eager" />
+    </figure>
+    <div class="prose"><Content /></div>
+  </article>
+</Base>
+
+<style>
+  article { padding-top: 3.5rem; }
+  .back { display: inline-block; margin-bottom: 1.5rem; font-size: var(--step--1); }
+  h1 { font-size: var(--step-3); }
+  .lede { font-size: var(--step-1); line-height: 1.45; margin-top: 1rem; }
+  .meta { display: grid; gap: 0.5rem; margin: 1.5rem 0 2rem; font-size: var(--step--1); }
+  .meta div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; }
+  dt { color: var(--ink-soft); }
+  dd { margin: 0; }
+  figure { margin: 0 0 2rem; }
+  img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 0 var(--alpha-side); }
+  .prose :global(h2) { font-size: var(--step-1); margin-top: 2.25rem; margin-bottom: 0.6rem; }
+  .prose :global(ul) { padding-left: 1.2rem; max-width: var(--measure); }
+  .prose :global(li) { margin-bottom: 0.5rem; }
+  .prose :global(li::marker) { color: var(--escape-side); }
+  .prose :global(code) { font-variation-settings: var(--legend); font-size: 0.92em; }
+</style>
