@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Fri, 28 Oct 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/routes/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/posts/react-router-dom.</guid>
+    <title>Nest Routes with React Router DOM</title>
+    <link>https://cwarcup.com/blog/posts/react-router-dom.</link>
+    <description>I recently started a new project and wanted to share how I set up my routes. I used React Router DOM to nest my routes and create a dynamic navigation bar. This post is about my journey in setting up my routes and the steps I took to get started.</description>
+    <pubDate>Fri, 28 Oct 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Routes</category>
+  </item>
+
+    </channel>
+  </rss>

@@ -1,0 +1,464 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Sat, 29 Jun 2024 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/posts/stripe-card-testing</guid>
+    <title>Resolving Stripe Card Testing Issues</title>
+    <link>https://cwarcup.com/blog/posts/stripe-card-testing</link>
+    <description>Recently, I encountered a challenging issue with Stripe where card testing by bots caused disputes. This post details how I tackled the problem, implemented additional security measures, and resolved the issue.</description>
+    <pubDate>Sat, 29 Jun 2024 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Stripe</category><category>Security</category><category>Web Development</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/from-apple-retail-to-remote-web-development</guid>
+    <title>From Apple Retail to Remote Web Development: My Journey</title>
+    <link>https://cwarcup.com/blog/posts/from-apple-retail-to-remote-web-development</link>
+    <description>After seven years at Apple, where I progressed from a part-time sales person to an associate manager, I transitioned to a remote web developer role at 14 Oranges. My journey began with self-taught web development and a bootcamp at Lighthouse Labs. While I initially missed the daily interactions of retail, I now thrive on managing large projects and solving complex problems in a remote setting. My background in Kinesiology fuels my passion for creating impactful digital health solutions. This career change has been challenging yet rewarding, and I’m excited about the future of digital health and continuous learning in web development.</description>
+    <pubDate>Fri, 28 Jun 2024 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>web development</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/simple-python-installation</guid>
+    <title>Setting Up Python on macOS: A Clean and Simple Approach</title>
+    <link>https://cwarcup.com/blog/posts/simple-python-installation</link>
+    <description>This article covers the key points of setting up Python using Homebrew, creating virtual environments, and managing packages. It&#39;s straightforward and easy to follow, making it a great reference for future use. Feel free to modify or expand on any sections to better fit your personal style or to include any additional insights you found particularly useful during the process.</description>
+    <pubDate>Tue, 25 Jun 2024 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>macOS</category><category>Python</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/building-client-relationships-in-a-remote-world</guid>
+    <title>Building Client Relationships in a Remote World</title>
+    <link>https://cwarcup.com/blog/posts/building-client-relationships-in-a-remote-world</link>
+    <description>Transitioning from a bustling retail environment at Apple to remote web development at 14 Oranges, I&#39;ve learned the importance of building strong client relationships virtually. In this post, I share my experiences and strategies for fostering effective communication, trust, and collaboration with clients while working remotely.</description>
+    <pubDate>Sun, 12 May 2024 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Client Relationships</category><category>Remote Work</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/ambiguity</guid>
+    <title>Navigating Ambiguity: Lessons from Apple to Web Development</title>
+    <link>https://cwarcup.com/blog/posts/ambiguity</link>
+    <description>My journey from Apple retail to web development has taught me invaluable lessons about navigating ambiguity. In this post, I share how handling uncertainty in a fast-paced retail environment has shaped my approach to problem-solving and project management in web development.</description>
+    <pubDate>Mon, 01 Apr 2024 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Ambiguity</category><category>Problem-Solving</category><category>Web Development</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/javascript/javascript-is-weird</guid>
+    <title>JavaScript is weird, but TypeScript can help</title>
+    <link>https://cwarcup.com/blog/language/javascript/javascript-is-weird</link>
+    <description>JavaScript is weird, but TypeScript can help you avoid some of its quirks. In this post, we&#39;ll take a look at some of the weird things that can happen in JavaScript, and how TypeScript can help you avoid them.</description>
+    <pubDate>Wed, 21 Dec 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>JavaScript</category><category>TypeScript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/useRef-hook</guid>
+    <title>React Hooks: useRef &amp; forwardRef</title>
+    <link>https://cwarcup.com/blog/how-to/useRef-hook</link>
+    <description>I never truly understood when I should use Reacts useRef hook. It felt similar to useState, but I never really understood the difference. I also never understood when I should use forwardRef. I will explain both of these hooks and when you should use them.</description>
+    <pubDate>Sun, 27 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Hooks</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/nullish-coalescing-vs-logicall-OR</guid>
+    <title>Nullish Coalescing Operator in JavaScript</title>
+    <link>https://cwarcup.com/blog/how-to/nullish-coalescing-vs-logicall-OR</link>
+    <description>I was reading some code and saw this nullish coalescing operator (??) which I had never seen these before, so I decided to look them up and write a blog post about them. I have always used the logical OR (||) operator to check for null or undefined values, but I learned that there is a better way to do it.</description>
+    <pubDate>Fri, 25 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>javascript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/graphQL</guid>
+    <title>GraphQL Basics</title>
+    <link>https://cwarcup.com/blog/how-to/graphQL</link>
+    <description>This article will help you get started making GraphQL queries and mutations. It covers the basics of creating a schema, queries, and mutations.</description>
+    <pubDate>Tue, 22 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>GraphQL</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/go/getting-started-with-go</guid>
+    <title>Basics of Go</title>
+    <link>https://cwarcup.com/blog/language/go/getting-started-with-go</link>
+    <description>Go is a programming language that is gaining popularity. It is a statically typed language that is compiled and has a garbage collector. It is a language that is easy to learn and has a lot of resources available for learning. In this article, we will learn the basics of Go.</description>
+    <pubDate>Mon, 07 Nov 2022 08:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Go</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/converting-to-typescript</guid>
+    <title>Converting to TypeScript from React JS</title>
+    <link>https://cwarcup.com/blog/posts/converting-to-typescript</link>
+    <description>I recently started to convert my React JS project to TypeScript. I wanted to share my journey in converting my project and the steps I took to get started. Here I cover a few key concepts when you convert a React JS project to TypeScript.</description>
+    <pubDate>Fri, 04 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>typescript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/redux-toolkit</guid>
+    <title>Redux Toolkit</title>
+    <link>https://cwarcup.com/blog/posts/redux-toolkit</link>
+    <description>Redux Toolkit is a library that helps you write Redux logic more easily. It requires much less boilerplate code than the classic Redux library. In this post, I will show you how to use Redux Toolkit to write Redux logic.</description>
+    <pubDate>Wed, 02 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Redux</category><category>RTK</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/redux</guid>
+    <title>Classic Redux Setup</title>
+    <link>https://cwarcup.com/blog/posts/redux</link>
+    <description>Cover the basics required to setup Redux in a React application. Covers reducers, actions, action types, and the store.</description>
+    <pubDate>Tue, 01 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Redux</category><category>State</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/react-router-dom</guid>
+    <title>Nest Routes with React Router DOM</title>
+    <link>https://cwarcup.com/blog/posts/react-router-dom</link>
+    <description>I recently started a new project and wanted to share how I set up my routes. I used React Router DOM to nest my routes and create a dynamic navigation bar. This post is about my journey in setting up my routes and the steps I took to get started.</description>
+    <pubDate>Fri, 28 Oct 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Routes</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/firebase</guid>
+    <title>Firebase - Authentication and Database</title>
+    <link>https://cwarcup.com/blog/posts/firebase</link>
+    <description>Basics of using Firebase for authentication and database storage. Covers how to set up a project, create a database, and authenticate users in a React app.</description>
+    <pubDate>Thu, 27 Oct 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Firebase</category><category>Database</category><category>Authentication</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/setting-up-terminal-for-web-dev</guid>
+    <title>Customizing Your Terminal Experience</title>
+    <link>https://cwarcup.com/blog/how-to/setting-up-terminal-for-web-dev</link>
+    <description>Little guide to getting your Mac terminal set up for web development - recommended plugins, themes, fonts, etc.</description>
+    <pubDate>Tue, 20 Sep 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Terminal</category><category>zsh</category><category>oh-my-zsh</category><category>web development</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/typescript/lhl-typescript</guid>
+    <title>Intro to TypeScript</title>
+    <link>https://cwarcup.com/blog/language/typescript/lhl-typescript</link>
+    <description>A quick introduction to TypeScript.</description>
+    <pubDate>Wed, 31 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Typescript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/web-sockets</guid>
+    <title>Web Sockets</title>
+    <link>https://cwarcup.com/blog/how-to/web-sockets</link>
+    <description>Web sockets are a way to communicate between a client and a server. They are used in real-time applications like chat apps, multiplayer games, and more.</description>
+    <pubDate>Tue, 30 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Web Sockets</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/whats-the-deal-with-linked-lists</guid>
+    <title>What&#39;s the Deal with Linked Lists?</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/whats-the-deal-with-linked-lists</link>
+    <description>Dive into the data structure that is the Linked List using JavaScript.</description>
+    <pubDate>Sat, 27 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Linked Lists</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/ruby/testing-with-rspec</guid>
+    <title>Introduction to RSpec and Testing in Ruby</title>
+    <link>https://cwarcup.com/blog/language/ruby/testing-with-rspec</link>
+    <description>Some handy tips and tricks for getting started with RSpec and testing in Ruby.</description>
+    <pubDate>Sat, 27 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Rspec</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/ruby/49-EDD-rails-example</guid>
+    <title>Implementing new features with Rails with EDD</title>
+    <link>https://cwarcup.com/blog/language/ruby/49-EDD-rails-example</link>
+    <description>Implementing new features with Rails with error-driven development.</description>
+    <pubDate>Fri, 26 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Migrations</category><category>Rails</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/ruby/48-database-migrations</guid>
+    <title>Database Migrations</title>
+    <link>https://cwarcup.com/blog/language/ruby/48-database-migrations</link>
+    <description>Understanding database migrations in a Rails application.</description>
+    <pubDate>Thu, 25 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Migrations</category><category>Rails</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/palindromes</guid>
+    <title>Palindromes - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/palindromes</link>
+    <description>Palindromes are words that are the same backwards and forwards. Here are a few examples that determine if a given string is a palindrome.</description>
+    <pubDate>Fri, 06 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Palindromes</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/queue-from-stack</guid>
+    <title>Creating a Queue from a Stack</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/queue-from-stack</link>
+    <description>Creating a queue from a stack.</description>
+    <pubDate>Wed, 04 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Queues</category><category>Stacks</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/heaps-and-priority-queues</guid>
+    <title>Heaps and Priority Queues</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/heaps-and-priority-queues</link>
+    <description>Binary Heaps &amp; Priority Queues in JavaScript</description>
+    <pubDate>Tue, 03 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Heaps</category><category>Priority Queues</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/chunk</guid>
+    <title>Chunked Arrays - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/chunk</link>
+    <description>Returning a chunk of data with a given size</description>
+    <pubDate>Tue, 03 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Chunk</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/circular-linked-lists</guid>
+    <title>Detecting Linked List Loops</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/circular-linked-lists</link>
+    <description>In a circular or linked list which loops, we do not have a tail. The &#39;last&#39; node in the list will point to a node in the list. This algorithm will detect if this has occurred.</description>
+    <pubDate>Mon, 02 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Singly Linked List</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/steps</guid>
+    <title>Printing Steps - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/steps</link>
+    <description>Console log a step shape with N levels using the &quot;#&quot; character.</description>
+    <pubDate>Mon, 02 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>steps</category><category>Algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/fizzbuzz</guid>
+    <title>FizzBuzz - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/fizzbuzz</link>
+    <description>FizzBuzz is a classic programming problem. The goal is to print the numbers from 1 to n. For multiples of three print &quot;Fizz&quot; instead of the number and for the multiples of five print &quot;Buzz&quot;. For numbers which are multiples of both three and five print &quot;FizzBuzz&quot;.</description>
+    <pubDate>Sun, 01 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>FizzBuzz</category><category>Algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/anagrams</guid>
+    <title>Anagrams - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/anagrams</link>
+    <description>Anagrams are words that contain the same letters, but in a different order.</description>
+    <pubDate>Sat, 30 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>anagrams</category><category>javascript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/capitalize</guid>
+    <title>Capitalize First Letter - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/capitalize</link>
+    <description>Capitalize the first letter of a string.</description>
+    <pubDate>Sat, 30 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>capitalize</category><category>javascript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/pyramid</guid>
+    <title>Printing a Pyramid Pattern - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/pyramid</link>
+    <description>Printing a series of &quot;#&quot; characters in the shape of a pyramid.</description>
+    <pubDate>Fri, 29 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Pyramid</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/singly-linked-lists</guid>
+    <title>Singly Linked List</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/singly-linked-lists</link>
+    <description>Singly Linked List is a popular interview topic. This is a simple implementation of a singly linked list will show you the ropes of how to implement a singly linked list.</description>
+    <pubDate>Thu, 28 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Singly Linked List</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stacks-queues</guid>
+    <title>Stacks and Queues</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stacks-queues</link>
+    <description>All about stacks and queues. Covers uses, methods and implementations.</description>
+    <pubDate>Thu, 28 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Stacks</category><category>Queues</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/trees/tree-traversal</guid>
+    <title>Traversing Binary Search Trees</title>
+    <link>https://cwarcup.com/blog/Data-Structures/trees/tree-traversal</link>
+    <description>How can we visit every node one time? There are many ways to print out the nodes of a tree.</description>
+    <pubDate>Wed, 27 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Binary Search Trees</category><category>Traversal</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/trees/Trees-binary-trees</guid>
+    <title>Trees and Binary Search Trees</title>
+    <link>https://cwarcup.com/blog/Data-Structures/trees/Trees-binary-trees</link>
+    <description>Terminology, implementation and common methods of trees and binary search trees.</description>
+    <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Trees</category><category>Binary Search Trees</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/hobbies/qmk</guid>
+    <title>QMK and VIA RGB Guide macOS</title>
+    <link>https://cwarcup.com/blog/hobbies/qmk</link>
+    <description>Guide on flashing QMK keyboards. This is a guide for macOS users.</description>
+    <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>QMK</category><category>VIA</category><category>hobbies</category><category>keyboards</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stack</guid>
+    <title>Stacks - JavaScript Data Structures</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stack</link>
+    <description>Overview of a stack, including creating, pushing, popping, and peeking.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>JavaScript</category><category>Stack</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/weaving-queues</guid>
+    <title>Weaving Two Queues Together - JavaScript Data Structures</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/weaving-queues</link>
+    <description>Weave receives two queues as arguments and combines the contents of each into new, third queue.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>JavaScript</category><category>Queues</category><category>Weaving</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/fib</guid>
+    <title>Fibonacci Sequence - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/fib</link>
+    <description>Generating and printing the &#39;n-th&#39; entry in the Fibonacci sequence.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Fibonacci</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/matrix</guid>
+    <title>Matrix Spiral Algorithm - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/matrix</link>
+    <description>Generating NxN spirals of arrays.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Matrix</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/queues</guid>
+    <title>Queues - JavaScript Data Structures</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/queues</link>
+    <description>Implementation and methods of a queue.</description>
+    <pubDate>Sun, 24 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Queues</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/graphs/graph-traversal</guid>
+    <title>Doubly Linked List</title>
+    <link>https://cwarcup.com/blog/Data-Structures/graphs/graph-traversal</link>
+    <description>Methods and implementation of a doubly linked list.</description>
+    <pubDate>Sat, 26 Feb 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Single Linked List</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/graphs/graphs</guid>
+    <title>Graphs</title>
+    <link>https://cwarcup.com/blog/Data-Structures/graphs/graphs</link>
+    <description>Methods and implementation of a graph.</description>
+    <pubDate>Sat, 26 Feb 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Graphs</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/doubly-linked-lists</guid>
+    <title>Doubly Linked List</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/doubly-linked-lists</link>
+    <description>Methods and implementation of a doubly linked list.</description>
+    <pubDate>Sat, 26 Feb 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Single Linked List</category>
+  </item>
+
+    </channel>
+  </rss>

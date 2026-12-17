@@ -1,0 +1,104 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Wed, 21 Dec 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/javascript/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/language/javascript/javascript-is-weird</guid>
+    <title>JavaScript is weird, but TypeScript can help</title>
+    <link>https://cwarcup.com/blog/language/javascript/javascript-is-weird</link>
+    <description>JavaScript is weird, but TypeScript can help you avoid some of its quirks. In this post, we&#39;ll take a look at some of the weird things that can happen in JavaScript, and how TypeScript can help you avoid them.</description>
+    <pubDate>Wed, 21 Dec 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>JavaScript</category><category>TypeScript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/nullish-coalescing-vs-logicall-OR</guid>
+    <title>Nullish Coalescing Operator in JavaScript</title>
+    <link>https://cwarcup.com/blog/how-to/nullish-coalescing-vs-logicall-OR</link>
+    <description>I was reading some code and saw this nullish coalescing operator (??) which I had never seen these before, so I decided to look them up and write a blog post about them. I have always used the logical OR (||) operator to check for null or undefined values, but I learned that there is a better way to do it.</description>
+    <pubDate>Fri, 25 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>javascript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/anagrams</guid>
+    <title>Anagrams - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/anagrams</link>
+    <description>Anagrams are words that contain the same letters, but in a different order.</description>
+    <pubDate>Sat, 30 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>anagrams</category><category>javascript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/capitalize</guid>
+    <title>Capitalize First Letter - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/capitalize</link>
+    <description>Capitalize the first letter of a string.</description>
+    <pubDate>Sat, 30 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>capitalize</category><category>javascript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/pyramid</guid>
+    <title>Printing a Pyramid Pattern - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/pyramid</link>
+    <description>Printing a series of &quot;#&quot; characters in the shape of a pyramid.</description>
+    <pubDate>Fri, 29 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Pyramid</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stack</guid>
+    <title>Stacks - JavaScript Data Structures</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/stack</link>
+    <description>Overview of a stack, including creating, pushing, popping, and peeking.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>JavaScript</category><category>Stack</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/weaving-queues</guid>
+    <title>Weaving Two Queues Together - JavaScript Data Structures</title>
+    <link>https://cwarcup.com/blog/Data-Structures/stacks-and-queues/weaving-queues</link>
+    <description>Weave receives two queues as arguments and combines the contents of each into new, third queue.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>JavaScript</category><category>Queues</category><category>Weaving</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/fib</guid>
+    <title>Fibonacci Sequence - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/fib</link>
+    <description>Generating and printing the &#39;n-th&#39; entry in the Fibonacci sequence.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Fibonacci</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/algo/matrix</guid>
+    <title>Matrix Spiral Algorithm - JavaScript Algorithms</title>
+    <link>https://cwarcup.com/blog/algo/matrix</link>
+    <description>Generating NxN spirals of arrays.</description>
+    <pubDate>Mon, 25 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Matrix</category><category>JavaScript</category><category>algorithms</category>
+  </item>
+
+    </channel>
+  </rss>

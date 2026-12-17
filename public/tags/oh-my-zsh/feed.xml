@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Tue, 20 Sep 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/oh-my-zsh/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/how-to/setting-up-terminal-for-web-dev</guid>
+    <title>Customizing Your Terminal Experience</title>
+    <link>https://cwarcup.com/blog/how-to/setting-up-terminal-for-web-dev</link>
+    <description>Little guide to getting your Mac terminal set up for web development - recommended plugins, themes, fonts, etc.</description>
+    <pubDate>Tue, 20 Sep 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Terminal</category><category>zsh</category><category>oh-my-zsh</category><category>web development</category>
+  </item>
+
+    </channel>
+  </rss>

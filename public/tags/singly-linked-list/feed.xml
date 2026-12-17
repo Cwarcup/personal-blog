@@ -1,0 +1,34 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Mon, 02 May 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/singly-linked-list/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/circular-linked-lists</guid>
+    <title>Detecting Linked List Loops</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/circular-linked-lists</link>
+    <description>In a circular or linked list which loops, we do not have a tail. The &#39;last&#39; node in the list will point to a node in the list. This algorithm will detect if this has occurred.</description>
+    <pubDate>Mon, 02 May 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Singly Linked List</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/singly-linked-lists</guid>
+    <title>Singly Linked List</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/singly-linked-lists</link>
+    <description>Singly Linked List is a popular interview topic. This is a simple implementation of a singly linked list will show you the ropes of how to implement a singly linked list.</description>
+    <pubDate>Thu, 28 Apr 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Data Structures</category><category>Singly Linked List</category>
+  </item>
+
+    </channel>
+  </rss>

@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Sat, 28 Jan 2023 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/react/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/projects/netflix-clone</guid>
+    <title>Netflix Clone Explained</title>
+    <link>https://cwarcup.com/blog/projects/netflix-clone</link>
+    <description>A brief explanation of my Netflix clone project. If you don&#39;t feel comfortable using Magic to sign in, you can view this post to learn about the project.</description>
+    <pubDate>Sat, 28 Jan 2023 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>typescript</category><category>nextjs</category><category>react</category><category>hasura</category><category>supabase</category><category>graphql</category><category>magic</category>
+  </item>
+
+    </channel>
+  </rss>

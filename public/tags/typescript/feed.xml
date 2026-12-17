@@ -1,0 +1,44 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Wed, 21 Dec 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/typescript/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/language/javascript/javascript-is-weird</guid>
+    <title>JavaScript is weird, but TypeScript can help</title>
+    <link>https://cwarcup.com/blog/language/javascript/javascript-is-weird</link>
+    <description>JavaScript is weird, but TypeScript can help you avoid some of its quirks. In this post, we&#39;ll take a look at some of the weird things that can happen in JavaScript, and how TypeScript can help you avoid them.</description>
+    <pubDate>Wed, 21 Dec 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>JavaScript</category><category>TypeScript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/posts/converting-to-typescript</guid>
+    <title>Converting to TypeScript from React JS</title>
+    <link>https://cwarcup.com/blog/posts/converting-to-typescript</link>
+    <description>I recently started to convert my React JS project to TypeScript. I wanted to share my journey in converting my project and the steps I took to get started. Here I cover a few key concepts when you convert a React JS project to TypeScript.</description>
+    <pubDate>Fri, 04 Nov 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>typescript</category>
+  </item>
+
+  <item>
+    <guid>https://cwarcup.com/blog/language/typescript/lhl-typescript</guid>
+    <title>Intro to TypeScript</title>
+    <link>https://cwarcup.com/blog/language/typescript/lhl-typescript</link>
+    <description>A quick introduction to TypeScript.</description>
+    <pubDate>Wed, 31 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Typescript</category>
+  </item>
+
+    </channel>
+  </rss>

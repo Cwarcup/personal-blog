@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>cwarcup - Curtis Warcup</title>
+      <link>https://cwarcup.com/blog</link>
+      <description>Personal blog and web development notes created by Curtis Warcup. Also contains projects and personal interests.</description>
+      <language>en-us</language>
+      <managingEditor>curtis.gwarcup@gmail.com (Curtis Warcup)</managingEditor>
+      <webMaster>curtis.gwarcup@gmail.com (Curtis Warcup)</webMaster>
+      <lastBuildDate>Sat, 27 Aug 2022 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://cwarcup.com/tags/linked-lists/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://cwarcup.com/blog/Data-Structures/linked-lists/whats-the-deal-with-linked-lists</guid>
+    <title>What&#39;s the Deal with Linked Lists?</title>
+    <link>https://cwarcup.com/blog/Data-Structures/linked-lists/whats-the-deal-with-linked-lists</link>
+    <description>Dive into the data structure that is the Linked List using JavaScript.</description>
+    <pubDate>Sat, 27 Aug 2022 00:00:00 GMT</pubDate>
+    <author>curtis.gwarcup@gmail.com (Curtis Warcup)</author>
+    <category>Linked Lists</category>
+  </item>
+
+    </channel>
+  </rss>
