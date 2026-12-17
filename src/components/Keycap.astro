@@ -12,18 +12,18 @@ const { key, href, label, current = false, accent = false } = Astro.props
   .cap {
     --top: var(--alpha); --side: var(--alpha-side);
     display: inline-grid; place-items: center;
-    width: 2.4rem; height: 2.4rem;
-    font-size: 0.95rem; font-weight: 600;
+    width: 3rem; height: 3rem;
+    font-size: 1.1rem; font-weight: 650;
     background: var(--top);
     border-radius: 7px;
-    box-shadow: 0 4px 0 var(--side), 0 5px 6px rgb(0 0 0 / 0.18), inset 0 1px 0 rgb(255 255 255 / 0.35);
+    box-shadow: 0 5px 0 var(--side), 0 7px 8px rgb(0 0 0 / 0.18), inset 0 1px 0 rgb(255 255 255 / 0.35);
     transform: translateY(0);
     transition: transform 70ms ease-out, box-shadow 70ms ease-out;
   }
   .accent .cap { --top: var(--escape); --side: var(--escape-side); color: #1b2330; }
   [aria-current='page'] .cap { --top: var(--mod); --side: var(--mod-side); color: #f4f5f7; }
   .keycap:hover .cap, .keycap.pressed .cap {
-    transform: translateY(3px);
+    transform: translateY(4px);
     box-shadow: 0 1px 0 var(--side), 0 1px 2px rgb(0 0 0 / 0.2), inset 0 1px 0 rgb(255 255 255 / 0.35);
   }
   .label { font-size: var(--step--1); color: var(--ink-soft); }
