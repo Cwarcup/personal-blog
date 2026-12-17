@@ -107,7 +107,7 @@
   - the status text equals `Open to remote roles across North America.` when it is enabled
   - when the status is disabled (the test builds with `STATUS_ENABLED=false`, which `site.ts` reads), there is no `[data-status]` element
   - `#contact` contains a `mailto:` link plus the GitHub and LinkedIn URLs from `site.links`
-  - client work links to `https://straightflushplumbing.ca` and `https://rankinspence.ca` (check the first URL with Curtis before launch)
+  - client work links to `https://straightflushplumbing.ca` (check the first URL with Curtis before launch)
 - [ ] **Step 2:** Run. Expected: FAIL.
 - [ ] **Step 3:** Build the sections in the spec's order: hero (name, one-line pitch, status), selected work, "How I work with Claude" (custom skills, MCP servers, scheduled agents and meeting→minutes, described generically), client work, career path (Apple 7 yrs / team of 100+ → bootcamp → 14 Oranges → AI-native full-stack), archive line (`Older projects → github.com/Cwarcup`), contact.
 - [ ] **Step 4:** Tests PASS, and the privacy test PASSES.

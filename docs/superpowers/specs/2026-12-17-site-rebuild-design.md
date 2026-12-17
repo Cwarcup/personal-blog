@@ -15,7 +15,7 @@ The headline is "a developer who builds real tools with Claude Code". Client wor
   3. **GlassesCMS**: replaces a 1996 Access application for a retail optical store. Covers customers, prescriptions, 127K SKUs, 630K historical orders, invoicing with GST/PST, and a full Access→Postgres migration. Built with Next.js 16, Prisma and Postgres. **No screenshots, and the store is not named.** Show it with an architecture/migration diagram instead.
   4. **WhatsApp MCP (fork)**: forked an open-source WhatsApp MCP server and changed it to fit his own setup (bridge connection handling, webhooks, audio, a macOS launchd install). Presented honestly as a fork with his changes.
 - A **"How I work with Claude"** section listing his custom skills, MCP servers and workflow (search over his own records, meeting-to-minutes, scheduled agents), as concrete evidence for AI-native roles.
-- **Client work** strip: Straight Flush Plumbing, Rankin Spence Group (live links).
+- **Client work** strip: Straight Flush Plumbing (live link).
 - **Résumé as an HTML page** that prints to a clean one- to two-page PDF, replacing the stale PDF. No current résumé exists: write it fresh, starting from the June 2025 LaTeX résumé (`~/code/latex-resume`) and adding the Claude Code work above. Curtis confirms his current role and dates during copy review.
 - **Open-to-roles status**: "Open to remote roles across North America." A single config value turns it on or off.
 - **Career path**: Apple (7 years, team of 100+), bootcamp, 14 Oranges (PHP/WordPress, Ubuntu servers), then AI-native full-stack work.

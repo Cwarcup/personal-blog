@@ -28,9 +28,9 @@ describe('home page', () => {
     expect(hrefs).toContain('https://www.linkedin.com/in/curtiswarcup/')
   })
 
-  it('links both client sites', () => {
+  it('links the client site', () => {
     const hrefs = home().querySelectorAll('#clients a').map((a) => a.getAttribute('href'))
-    expect(hrefs).toEqual(expect.arrayContaining(['https://straightflush.ca', 'https://rankinspence.ca']))
+    expect(hrefs).toEqual(['https://straightflush.ca'])
   })
 
   it('renders no status element when the status is switched off', () => {
