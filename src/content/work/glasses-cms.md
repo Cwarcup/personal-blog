@@ -1,6 +1,6 @@
 ---
 title: GlassesCMS
-summary: Replacing a 1996 Access database for a retail optical store with a modern web app, migrating 630,000 orders without losing a record.
+summary: Replacing a 1996 Access database for a retail optical store with a modern web app, with a migration built to carry over all 630,000 historical orders.
 order: 3
 stack: [Next.js 16, TypeScript, PostgreSQL 16, Prisma 7, Tailwind CSS 4, shadcn/ui, Claude Code]
 role: Sole developer
@@ -29,4 +29,4 @@ Claude Code did the heavy lifting on reverse-engineering the Access schema, writ
 
 ## Result
 
-A modern, maintainable system with the full history intact, built by one developer.
+A modern, maintainable system that reproduces everything the old one did, with a migration that has been run end to end against the real data. Built by one developer.

@@ -29,4 +29,4 @@ I built it with Claude Code and packaged each capability as a Claude skill, so t
 
 ## Result
 
-Questions that took an evening now take a minute, with a citation attached. Minutes go out the same week as the meeting. The council makes decisions with the full history in front of it.
+Questions that took an evening now take a minute, with a citation attached. Draft minutes are ready soon after the meeting instead of weeks later. The council makes decisions with the full history in front of it.

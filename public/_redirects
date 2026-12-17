@@ -1,12 +1,15 @@
-# First matching rule wins: keep specific rules above the catch-alls.
+# First matching rule wins. Exact rules go above the wildcard rules.
 /blog/posts/from-apple-retail-to-remote-web-development  /writing/from-apple-retail-to-remote-web-development  301
-/blog/*  /  301
+/blog/posts/from-apple-retail-to-remote-web-development/  /writing/from-apple-retail-to-remote-web-development  301
 /blog  /  301
 /posts  /  301
-/tags/*  /  301
 /tags  /  301
 /tools  /  301
 /about  /  301
 /projects  /#work  301
+/feed.xml  /  301
+/sitemap.xml  /sitemap-index.xml  301
 /static/curtis_warcup_resume.pdf  /resume  301
 /static/Curtis_Warcup_Resume.pdf  /resume  301
+/blog/*  /  301
+/tags/*  /  301

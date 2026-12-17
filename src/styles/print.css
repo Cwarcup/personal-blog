@@ -1,5 +1,6 @@
 @media print {
   @page { margin: 14mm 16mm; }
+  :root { --ink: #000; --ink-soft: #444; --rule: #bbb; }
   html { background: #fff; color: #000; }
   body { font-size: 10pt; line-height: 1.4; }
   nav, footer, .skip, [data-shortcut-hint], .print-button { display: none !important; }
