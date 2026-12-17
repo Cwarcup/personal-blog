@@ -1,0 +1,57 @@
+---
+import '../styles/global.css'
+import KeycapNav from '../components/KeycapNav.astro'
+import site from '../data/site'
+
+interface Props { title: string; description: string; path: string }
+const { title, description, path } = Astro.props
+const canonical = new URL(path, Astro.site)
+const ogImage = new URL('/static/images/twitter-card.png', Astro.site)
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/static/favicons/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/static/favicons/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {site.analyticsToken && (
+      <script defer is:inline src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.analyticsToken })}></script>
+    )}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="page">
+      <KeycapNav current={path} />
+      <main id="main"><slot /></main>
+      <footer class="site muted">
+        <p>Built by {site.name} in Vancouver with Astro. Hosted on Cloudflare.</p>
+      </footer>
+    </div>
+    <script>
+      import { shortcutFor } from '../scripts/shortcuts'
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+      document.addEventListener('keydown', (e) => {
+        const t = e.target as HTMLElement
+        const href = shortcutFor(e, { tagName: t.tagName ?? '', isContentEditable: !!t.isContentEditable })
+        if (!href) return
+        const cap = document.querySelector(`nav a[data-key="${e.key.toLowerCase()}"]`)
+        if (cap && !reduce) {
+          cap.classList.add('pressed')
+          setTimeout(() => location.assign(href), 90)
+        } else location.assign(href)
+      })
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+---
+import Keycap from './Keycap.astro'
+interface Props { current: string }
+const { current } = Astro.props
+const items = [
+  { key: 'h', href: '/', label: 'Home' },
+  { key: 'w', href: '/#work', label: 'Work' },
+  { key: 'r', href: '/resume', label: 'Résumé' },
+  { key: 'c', href: '/#contact', label: 'Contact', accent: true },
+]
+---
+<nav aria-label="Main">
+  {items.map((i) => <Keycap {...i} current={i.href === current} />)}
+</nav>
+<p class="hint muted" data-shortcut-hint>Press a key to jump.</p>
+
+<style>
+  nav { display: flex; flex-wrap: wrap; gap: 1.1rem 1.6rem; padding-top: 2rem; }
+  .hint { font-size: var(--step--1); margin: 0.9rem 0 0; }
+  @media (hover: none) { .hint { display: none; } }
+</style>

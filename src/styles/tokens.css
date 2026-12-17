@@ -1,0 +1,48 @@
+/* Colorway: anodized silver case, light alphas, slate modifiers, mustard escape key. */
+:root {
+  --case: #d7dbe1;
+  --alpha: #f4f5f7;
+  --alpha-side: #c4c9d1;
+  --mod: #4a5868;
+  --mod-side: #303b48;
+  --ink: #1b2330;
+  --ink-soft: #4d5868;
+  --rule: #b9c0ca;
+  --escape: #e2a90b;
+  --escape-side: #b0820a;
+  --led: #2f9e5b;
+  --focus: #1f5fd6;
+
+  --font: 'Recursive Variable', ui-sans-serif, system-ui, sans-serif;
+  --legend: 'MONO' 1, 'CASL' 0;
+  --body: 'MONO' 0, 'CASL' 0;
+  --display: 'MONO' 0, 'CASL' 0.6;
+
+  /* Modular scale, ratio 1.25 */
+  --step--1: 0.85rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.33rem;
+  --step-2: 1.66rem;
+  --step-3: 2.07rem;
+  --step-4: clamp(2.6rem, 7vw, 4.2rem);
+
+  --measure: 66ch;
+  --space: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --case: #1a2130;
+    --alpha: #2a3344;
+    --alpha-side: #161c27;
+    --mod: #6c7d92;
+    --mod-side: #47566a;
+    --ink: #e6eaf0;
+    --ink-soft: #a8b2c0;
+    --rule: #364052;
+    --escape: #e8b222;
+    --escape-side: #9c7509;
+    --led: #4cc27c;
+    --focus: #7fa8ff;
+  }
+}

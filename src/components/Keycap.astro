@@ -1,0 +1,32 @@
+---
+interface Props { key: string; href: string; label: string; current?: boolean; accent?: boolean }
+const { key, href, label, current = false, accent = false } = Astro.props
+---
+<a class:list={['keycap', { accent }]} href={href} data-key={key} aria-current={current ? 'page' : undefined}>
+  <kbd class="cap" aria-hidden="true">{key.toUpperCase()}</kbd>
+  <span class="label">{label}</span>
+</a>
+
+<style>
+  .keycap { display: inline-flex; align-items: center; gap: 0.55rem; text-decoration: none; color: var(--ink); }
+  .cap {
+    --top: var(--alpha); --side: var(--alpha-side);
+    display: inline-grid; place-items: center;
+    width: 2.4rem; height: 2.4rem;
+    font-size: 0.95rem; font-weight: 600;
+    background: var(--top);
+    border-radius: 7px;
+    box-shadow: 0 4px 0 var(--side), 0 5px 6px rgb(0 0 0 / 0.18), inset 0 1px 0 rgb(255 255 255 / 0.35);
+    transform: translateY(0);
+    transition: transform 70ms ease-out, box-shadow 70ms ease-out;
+  }
+  .accent .cap { --top: var(--escape); --side: var(--escape-side); color: #1b2330; }
+  [aria-current='page'] .cap { --top: var(--mod); --side: var(--mod-side); color: #f4f5f7; }
+  .keycap:hover .cap, .keycap.pressed .cap {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--side), 0 1px 2px rgb(0 0 0 / 0.2), inset 0 1px 0 rgb(255 255 255 / 0.35);
+  }
+  .label { font-size: var(--step--1); color: var(--ink-soft); }
+  .keycap:hover .label { color: var(--ink); }
+  @media (max-width: 30rem) { .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+</style>
