@@ -21,4 +21,6 @@ npm test         # builds, then runs the Vitest suite
 
 ## Deploy
 
-Pushing to `main` deploys through Cloudflare Workers Builds (build: `npm run build`, deploy: `npx wrangler deploy`). To deploy by hand: `npm run deploy`. For Cloudflare Web Analytics, set `PUBLIC_CF_BEACON_TOKEN` at build time.
+Every push to `main` deploys automatically. Cloudflare Workers Builds is connected to this repo: it runs `npm run build`, then `npx wrangler deploy`, to the `cwarcup` Worker, which serves cwarcup.com and www.cwarcup.com. Build logs are in the Cloudflare dashboard under Workers & Pages → cwarcup → Deployments.
+
+To deploy by hand: `npm run deploy`. For Cloudflare Web Analytics, set `PUBLIC_CF_BEACON_TOKEN` as a build variable.
