@@ -1,0 +1,20 @@
+---
+import Base from './Base.astro'
+const { frontmatter, url } = Astro.props
+const date = new Date(frontmatter.date).toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+---
+<Base title={`${frontmatter.title}, Curtis Warcup`} description={frontmatter.summary} path={url ?? '/'}>
+  <article class="essay">
+    <h1>{frontmatter.title}</h1>
+    <p class="muted date"><time datetime={frontmatter.date}>{date}</time></p>
+    <slot />
+  </article>
+</Base>
+
+<style>
+  .essay { padding-top: 3.5rem; }
+  .essay h1 { font-size: var(--step-3); }
+  .date { font-size: var(--step--1); margin: 0.75rem 0 2.5rem; }
+  .essay :global(h2) { font-size: var(--step-1); margin-top: 2.25rem; margin-bottom: 0.6rem; }
+  .essay :global(ul) { padding-left: 1.2rem; max-width: var(--measure); }
+</style>
