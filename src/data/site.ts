@@ -4,7 +4,7 @@ const site = {
   name: 'Curtis Warcup',
   title: 'Curtis Warcup — Full-stack developer building with Claude Code',
   tagline:
-    'Full-stack developer in Vancouver. I build real tools with Claude Code — and I spent seven years leading teams at Apple before I wrote my first line.',
+    'Full-stack developer in Vancouver, building real tools with Claude Code. Before that: seven years at Apple, the last few leading a team of 100+.',
   email: 'curtis.gwarcup@gmail.com',
   links: {
     github: 'https://github.com/Cwarcup',
